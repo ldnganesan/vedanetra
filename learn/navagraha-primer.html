@@ -415,17 +415,17 @@ for(const g of G){
 
 /* comparison table */
 const rows = [
- ["☉","Sun","ஞாயிறு","Sūrya","Malefic · sattva","Leo","Aries 10°","Libra 10°","6 yr","Ruby"],
- ["☽","Moon","திங்கள்","Chandra","Benefic* · sattva","Cancer","Taurus 3°","Scorpio 3°","10 yr","Pearl"],
- ["♂","Mars","செவ்வாய்","Maṅgala","Malefic · tamas","Aries, Scorpio","Capricorn 28°","Cancer 28°","7 yr","Red coral"],
- ["☿","Mercury","புதன்","Budha","Benefic† · rajas","Gemini, Virgo","Virgo 15°","Pisces 15°","17 yr","Emerald"],
- ["♃","Jupiter","வியாழன்","Guru","Benefic · sattva","Sagittarius, Pisces","Cancer 5°","Capricorn 5°","16 yr","Yellow sapphire"],
- ["♀","Venus","வெள்ளி","Śukra","Benefic · rajas","Taurus, Libra","Pisces 27°","Virgo 27°","20 yr","Diamond"],
- ["♄","Saturn","சனி","Śani","Malefic · tamas","Capricorn, Aquarius","Libra 20°","Aries 20°","19 yr","Blue sapphire"],
- ["☊","Rāhu","ராகு","Rāhu","Malefic · tamas","— ⚠","Taurus/Gemini ⚠","Scorpio/Sag. ⚠","18 yr","Hessonite"],
- ["☋","Ketu","கேது","Ketu","Malefic · tamas","— ⚠","Scorpio/Sag. ⚠","Taurus/Gemini ⚠","7 yr","Cat's-eye"],
+ ["☉","Sun","ஞாயிறு","Sūrya","Malefic · sattva","Leo","Aries 10°","Libra 10°","Leo 0°–20°","6 yr","Ruby"],
+ ["☽","Moon","திங்கள்","Chandra","Benefic* · sattva","Cancer","Taurus 3°","Scorpio 3°","Taurus 4°–30°","10 yr","Pearl"],
+ ["♂","Mars","செவ்வாய்","Maṅgala","Malefic · tamas","Aries, Scorpio","Capricorn 28°","Cancer 28°","Aries 0°–12°","7 yr","Red coral"],
+ ["☿","Mercury","புதன்","Budha","Benefic† · rajas","Gemini, Virgo","Virgo 15°","Pisces 15°","Virgo 16°–20°","17 yr","Emerald"],
+ ["♃","Jupiter","வியாழன்","Guru","Benefic · sattva","Sagittarius, Pisces","Cancer 5°","Capricorn 5°","Sagittarius 0°–10°","16 yr","Yellow sapphire"],
+ ["♀","Venus","வெள்ளி","Śukra","Benefic · rajas","Taurus, Libra","Pisces 27°","Virgo 27°","Libra 0°–15°","20 yr","Diamond"],
+ ["♄","Saturn","சனி","Śani","Malefic · tamas","Capricorn, Aquarius","Libra 20°","Aries 20°","Aquarius 0°–20°","19 yr","Blue sapphire"],
+ ["☊","Rāhu","ராகு","Rāhu","Malefic · tamas","— ⚠","Taurus/Gemini ⚠","Scorpio/Sag. ⚠","— ⚠","18 yr","Hessonite"],
+ ["☋","Ketu","கேது","Ketu","Malefic · tamas","— ⚠","Scorpio/Sag. ⚠","Taurus/Gemini ⚠","— ⚠","7 yr","Cat's-eye"],
 ];
-const head = ["","Graha","Tamil","Sanskrit","Nature","Owns","Exalts","Debilitates","Daśā","Gem"];
+const head = ["","Graha","Tamil","Sanskrit","Nature","Owns","Exalts","Debilitates","Mūlatrikoṇa","Daśā","Gem"];
 const thead = head.map(h=>`<th>${h}</th>`).join("");
 const tbody = rows.map(r=>{
   const cells = r.map((c,i)=>{
@@ -443,7 +443,7 @@ main.appendChild(el(`
     <div class="tablewrap">
       <table class="cmp"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table>
     </div>
-    <p class="tnote">* Moon: benefic waxing, malefic waning. &nbsp;† Mercury: benefic alone, but takes the nature of its associates. &nbsp;⚠ The nodes' sign-rulership and dignity are disputed across schools.<br><b style="color:var(--soft)">Vimśottarī daśā total = 120 years</b> (Ketu 7 · Venus 20 · Sun 6 · Moon 10 · Mars 7 · Rāhu 18 · Jupiter 16 · Saturn 19 · Mercury 17).</p>
+    <p class="tnote">* Moon: benefic waxing, malefic waning. &nbsp;† Mercury: benefic alone, but takes the nature of its associates. &nbsp;⚠ The nodes' sign-rulership and dignity are disputed across schools.<br><b style="color:var(--soft)">Mūlatrikoṇa</b> is the part of a sign where a graha is especially strong, ranked below exaltation and above its own sign. The degree limits vary slightly between texts.<br><b style="color:var(--soft)">Vimśottarī daśā total = 120 years</b> (Ketu 7 · Venus 20 · Sun 6 · Moon 10 · Mars 7 · Rāhu 18 · Jupiter 16 · Saturn 19 · Mercury 17).</p>
   </div>
 </section>`));
 
